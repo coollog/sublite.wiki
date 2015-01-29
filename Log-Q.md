@@ -1,18 +1,27 @@
-New Features:
+**New Features:**
 
 1/27/15
-* added registered/nonregistered users to stats page - finished off isue #59
-    * solved issue of job->recruiter being changed to user viewing - remember to use $MJob->save with false as second argument to avoid replacing the job->recruiter field
+* added registered/nonregistered users to stats page - finished off issue #59
 
 1/28/15
-* fixed all the job listings that were affected by the previously-fixed issue
-* moved some new files to the new file structure that weren't included in the file structure change commit, will change file structure again to have all controllers/models/views/etc. within app/ instead of employers/
-* set up local copy of sublite so I don't have to send test on remote server
-* fixed timezone error occurring in the header file
-* put all application controllers into app/ and changed all dirpre's to use this new file structure
 * added recruiters who made companies but not job listings list to stats page
 * allowed for multiple industry selection for company profile - finished off issue #36
   * changed select list to a checkbox list for industry selection
   * wrote migration to change company->industry to array
   * added multi-support for saving company profile
+
+**Issues fixed:**
+
+1/27/15
+* solved issue of job->recruiter being changed to user viewing - remember to use $MJob->save with false as second argument to avoid replacing the job->recruiter field
+
+1/28/15
+* fixed all the job listings that were affected by the previously-fixed issue
+* moved some new files to the new file structure that weren't included in the file structure change commit, will change file structure again to have all controllers/models/views/etc. within app/ instead of employers/
+* fixed timezone error occurring in the header file
+* put all application controllers into app/ and changed all dirpre's to use this new file structure
+
+**Miscellaneous:**
+* moved some new files to the new file structure that weren't included in the file structure change commit, will change file structure again to have all controllers/models/views/etc. within app/ instead of employers/
+* set up local copy of sublite so I don't have to send test on remote server
 * wrote bash script for backing up database into mongosaves/dump
