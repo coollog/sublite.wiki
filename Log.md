@@ -4,3 +4,4 @@
 
 1/28/15
 * fixed all the job listings that were affected by the previously-fixed issue
+* moved some new files to the new file structure that weren't included in the file structure change commit, will change file structure again to have all controllers/models/views/etc. within app/ instead of employers/
