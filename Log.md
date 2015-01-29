@@ -9,7 +9,7 @@
 * fixed timezone error occurring in the header file
 * put all application controllers into app/ and changed all dirpre's to use this new file structure
 * added recruiters who made companies but not job listings list to stats page
-* allowed for multiple industry selection for company profile
+* allowed for multiple industry selection for company profile - finished off issue #36
   * changed select list to a checkbox list for industry selection
   * wrote migration to change company->industry to array
   * added multi-support for saving company profile
