@@ -1,5 +1,5 @@
 1/27/15
-* added registered/nonregistered users to stats page
+* added registered/nonregistered users to stats page - finished off isue #59
 * solved issue of job->recruiter being changed to user viewing - remember to use $MJob->save with false as second argument to avoid replacing the job->recruiter field
 
 1/28/15
