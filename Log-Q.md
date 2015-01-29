@@ -27,3 +27,5 @@
 * moved some new files to the new file structure that weren't included in the file structure change commit, will change file structure again to have all controllers/models/views/etc. within app/ instead of employers/
 * set up local copy of sublite so I don't have to send test on remote server
 * wrote bash script for backing up database into mongosaves/dump
+
+**Customer support:**
