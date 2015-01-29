@@ -10,6 +10,9 @@
   * wrote migration to change company->industry to array
   * added multi-support for saving company profile
 
+1/29/15
+* started housing conversion by setting up controller and model placeholders and url will be under housingnew/
+
 **Issues fixed:**
 
 1/27/15
@@ -20,6 +23,10 @@
 * moved some new files to the new file structure that weren't included in the file structure change commit, will change file structure again to have all controllers/models/views/etc. within app/ instead of employers/
 * fixed timezone error occurring in the header file
 * put all application controllers into app/ and changed all dirpre's to use this new file structure
+
+1/29/15
+* added pass.php back to housing
+* fixed privacy and terms pages
 
 **Miscellaneous:**
 
