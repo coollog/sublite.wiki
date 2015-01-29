@@ -1,2 +1,2 @@
-** 1/28/15 **
-*Fixed critical error
+1/28/15
+* Fixed critical error
