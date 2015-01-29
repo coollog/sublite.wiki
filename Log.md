@@ -8,3 +8,4 @@
 * set up local copy of sublite so I don't have to send test on remote server
 * fixed timezone error occurring in the header file
 * put all application controllers into app/ and changed all dirpre's to use this new file structure
+* added recruiters who made companies but not job listings list to stats page
