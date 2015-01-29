@@ -12,5 +12,5 @@
 * allowed for multiple industry selection for company profile
   * changed select list to a checkbox list for industry selection
   * wrote migration to change company->industry to array
-  * need to add multi-support for saving company profile, searching by industry, and viewing company profile
+  * added multi-support for saving company profile
 * wrote bash script for backing up database into mongosaves/dump
