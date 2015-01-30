@@ -1,3 +1,7 @@
+1/30/15
+* Fixed icon sizing problem on job listings
+* Added more legal language around the internships side
+
 1/29/15
 * Fixed error reporting protocol
 
