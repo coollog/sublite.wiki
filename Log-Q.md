@@ -12,6 +12,8 @@
 
 1/29/15
 * started housing conversion by setting up controller and model placeholders and url will be under housingnew/
+* formatted data for sublet
+* wrote backend to add a sublet listing
 
 **Issues fixed:**
 
