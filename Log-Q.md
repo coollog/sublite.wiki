@@ -42,6 +42,9 @@
 
 **Customer support:**
 
+2/1/15
+* helped add Kansas City to list of suggested cities for Sprint
+* helped Andy by adding hunterschools.org to our whitelist
 
 **Lines of code:**
 
