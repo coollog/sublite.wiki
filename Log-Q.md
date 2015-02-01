@@ -15,6 +15,9 @@
 * formatted data for sublet
 * wrote backend to add a sublet listing
 
+2/1/15
+* added Kansas City to list of suggested cities
+
 **Issues fixed:**
 
 1/27/15
