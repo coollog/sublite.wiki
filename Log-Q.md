@@ -17,6 +17,7 @@
 
 2/1/15
 * added Kansas City to list of suggested cities
+* finished implementing adding sublets and editing sublets to the new housing site, now need to finish implementing the new sublet form
 
 **Issues fixed:**
 
