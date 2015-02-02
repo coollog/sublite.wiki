@@ -35,6 +35,9 @@
 * added pass.php back to housing
 * fixed privacy and terms pages
 
+2/1/15
+* added logos and banners to all company profiles that did not have them
+
 **Miscellaneous:**
 
 1/28/15
