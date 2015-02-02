@@ -2,6 +2,7 @@
 * Fixed Facebook tagline
 * Fixed title - google search still said "SubLite for Employers"
 * Fixed link colors
+* Made messaging links only visible for logged in students (not visible for recruiters, and a "Sign up to register!" link for people who weren't logged in)
 
 1/30/15
 * Fixed icon sizing problem on job listings
