@@ -20,6 +20,9 @@
 * finished implementing adding sublets and editing sublets to the new housing site, now need to finish implementing the new sublet form
 * implemented backend of viewing sublets
 
+2/2/15
+* added the new promotional video to the front page
+
 **Issues fixed:**
 
 1/27/15
