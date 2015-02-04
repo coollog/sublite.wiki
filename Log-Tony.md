@@ -1,5 +1,6 @@
 2/3/15
 * Made forms perfect <3
+* Fixed navbar issues
 
 2/1/15
 * Fixed Facebook tagline
