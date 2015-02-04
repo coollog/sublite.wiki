@@ -1,3 +1,6 @@
+2/3/15
+* Made forms perfect <3
+
 2/1/15
 * Fixed Facebook tagline
 * Fixed title - google search still said "SubLite for Employers"
