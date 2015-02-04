@@ -43,6 +43,8 @@
 
 2/3/15
 * changed the notice showing page to be in same format as the rest of the pages (panel and content)
+* fixed spacing on text boxes
+* added text above listing url on job form telling explicitly to place the application url
 
 **Miscellaneous:**
 
