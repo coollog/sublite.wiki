@@ -41,6 +41,9 @@
 2/1/15
 * added logos and banners to all company profiles that did not have them
 
+2/3/15
+* changed the notice showing page to be in same format as the rest of the pages (panel and content)
+
 **Miscellaneous:**
 
 1/28/15
