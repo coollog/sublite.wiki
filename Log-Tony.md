@@ -1,3 +1,7 @@
+2/4/15
+* Added more images to opengraph
+* Fix critical navbar bug
+
 2/3/15
 * Made forms perfect <3
 * Fixed navbar issues
