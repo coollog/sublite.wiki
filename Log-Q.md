@@ -23,6 +23,15 @@
 2/2/15
 * added the new promotional video to the front page
 
+2/4/15
+* finished making the referral system's backend
+
+2/5/15
+* finished making the frontend of the recruiter system minus being able to invite contacts from Gmail
+
+2/6/15
+* still figuring out how to get Google OAuth to work with sending emails
+
 **Issues fixed:**
 
 1/27/15
@@ -58,6 +67,10 @@
 2/1/15
 * helped add Kansas City to list of suggested cities for Sprint
 * helped Andy by adding hunterschools.org to our whitelist
+
+2/6/15
+* helped Fiona reset account
+* helped Dexter change company name
 
 **Lines of code:**
 
