@@ -75,6 +75,9 @@
 * helped Fiona reset account
 * helped Dexter change company name
 
+2/9/15
+* helped Dexter fix his company name
+
 **Lines of code:**
 
 1/28/2015 - 14426
