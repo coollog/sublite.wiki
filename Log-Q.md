@@ -65,6 +65,9 @@
 * set up local copy of sublite so I don't have to send test on remote server
 * wrote bash script for backing up database into mongosaves/dump
 
+2/9/15
+* wrote scraper to scrape emails from orgsync
+
 **Customer support:**
 
 2/1/15
