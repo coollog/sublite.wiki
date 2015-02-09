@@ -32,6 +32,9 @@
 2/6/15
 * still figuring out how to get Google OAuth to work with sending emails - gave up and instead just importing contacts to send a mail from info@sublite.net
 
+2/8/15
+* trying to get contacts selection to work
+
 **Issues fixed:**
 
 1/27/15
