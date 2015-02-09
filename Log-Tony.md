@@ -1,6 +1,10 @@
+2/8/15
+* Clicks on the "Apply Now" button are now tracked
+* Fixed line-height on image uploading
+
 2/4/15
 * Added more images to opengraph
-* Fix critical navbar bug
+* Fixed critical navbar bug
 
 2/3/15
 * Made forms perfect <3
