@@ -35,6 +35,9 @@
 2/8/15
 * finished email contacts selection and send invite system!
 
+2/10/15
+* added email referral report sending
+
 **Issues fixed:**
 
 1/27/15
