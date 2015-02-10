@@ -37,6 +37,7 @@
 
 2/10/15
 * added email referral report sending
+* changed email referral contacts selection to show only .edu emails
 
 **Issues fixed:**
 
