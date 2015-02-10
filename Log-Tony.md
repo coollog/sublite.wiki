@@ -1,3 +1,6 @@
+2/9/15
+* Must be logged in to apply for job
+
 2/8/15
 * Clicks on the "Apply Now" button are now tracked
 * Fixed line-height on image uploading
