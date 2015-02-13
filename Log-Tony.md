@@ -1,3 +1,8 @@
+2/12/15
+* Made it so users can switch login portals at the login page
+* Apply Now button wasn't working for employers - fixed
+* Began setting up analytics display
+
 2/9/15
 * Must be logged in to apply for job
 
