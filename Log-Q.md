@@ -39,6 +39,11 @@
 * added email referral report sending
 * changed email referral contacts selection to show only .edu emails
 
+2/12/15
+* finished sublet add/edit/view backend
+* finished sublet editing form
+* finished sublet search form and results
+
 **Issues fixed:**
 
 1/27/15
