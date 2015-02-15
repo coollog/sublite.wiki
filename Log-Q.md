@@ -44,6 +44,10 @@
 * finished sublet editing form
 * finished sublet search form and results
 
+2/15/15
+* finish sublet validations
+
+
 **Issues fixed:**
 
 1/27/15
