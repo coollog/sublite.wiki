@@ -47,6 +47,8 @@
 2/15/15
 * finish sublet validations
 
+2/17/15
+* finished search, now just need to implement subletsearchresults and viewsublet
 
 **Issues fixed:**
 
