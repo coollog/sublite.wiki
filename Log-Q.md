@@ -50,6 +50,9 @@
 2/17/15
 * finished search, now just need to implement subletsearchresults and viewsublet
 
+2/19/15
+* wrote migration for converting existing database housing listings into new schema
+
 **Issues fixed:**
 
 1/27/15
