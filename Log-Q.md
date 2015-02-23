@@ -52,6 +52,10 @@
 
 2/19/15
 * wrote migration for converting existing database housing listings into new schema
+* finished sublet creation and edition
+
+2/22/15
+* wrote viewsublet
 
 **Issues fixed:**
 
