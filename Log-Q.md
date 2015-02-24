@@ -57,6 +57,9 @@
 2/22/15
 * wrote viewsublet
 
+2/24/15
+* finished viewsublet and fixed search
+
 **Issues fixed:**
 
 1/27/15
