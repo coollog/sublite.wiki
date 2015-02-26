@@ -65,6 +65,12 @@
 * added dynamic slider to sublet listing photos
 * fixed referral system
 
+2/26/15
+* added student profile editing
+* added sublet management
+* formatted sublet searching
+* finished everything else up
+
 **Issues fixed:**
 
 1/27/15
