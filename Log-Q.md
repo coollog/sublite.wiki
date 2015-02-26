@@ -61,6 +61,10 @@
 * finished viewsublet and fixed search
 * changed csv.php to sort by id
 
+2/25/15
+* added dynamic slider to sublet listing photos
+* fixed referral system
+
 **Issues fixed:**
 
 1/27/15
