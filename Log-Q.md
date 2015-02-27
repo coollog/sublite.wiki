@@ -70,6 +70,7 @@
 * added sublet management
 * formatted sublet searching
 * finished everything else up
+* merged and released!
 
 **Issues fixed:**
 
