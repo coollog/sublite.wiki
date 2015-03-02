@@ -77,6 +77,9 @@
 * linkified message content
 * fixed the new code for open graph support for sublets
 
+3/2/15
+* changed confirmation email message
+
 **Issues fixed:**
 
 1/27/15
