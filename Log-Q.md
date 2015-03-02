@@ -72,6 +72,11 @@
 * finished everything else up
 * merged and released!
 
+3/1/15
+* added email notification for message sending
+* linkified message content
+* fixed the new code for open graph support for sublets
+
 **Issues fixed:**
 
 1/27/15
