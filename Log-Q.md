@@ -79,6 +79,7 @@
 
 3/2/15
 * changed confirmation email message
+* refactored the navbar
 
 **Issues fixed:**
 
