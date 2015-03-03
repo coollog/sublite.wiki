@@ -84,6 +84,7 @@
 
 3/3/15
 * allowed for showing new lines in messages
+* saved saving of company form automatically
 
 **Issues fixed:**
 
