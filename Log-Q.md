@@ -82,6 +82,9 @@
 * refactored the navbar
 * added send report when searching
 
+3/3/15
+* allowed for showing new lines in messages
+
 **Issues fixed:**
 
 1/27/15
