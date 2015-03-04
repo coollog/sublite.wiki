@@ -86,6 +86,9 @@
 * allowed for showing new lines in messages
 * saved saving of company form automatically
 
+3/4/15
+* searches now save in database rather than send email report
+
 **Issues fixed:**
 
 1/27/15
