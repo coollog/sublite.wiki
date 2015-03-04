@@ -88,6 +88,7 @@
 
 3/4/15
 * searches now save in database rather than send email report
+* refactored footer and added new team page
 
 **Issues fixed:**
 
