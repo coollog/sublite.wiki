@@ -92,6 +92,7 @@
 
 3/5/15
 * added old faq into new faq
+* added recruiter list with date and company to stats
 
 **Issues fixed:**
 
@@ -115,6 +116,9 @@
 * changed the notice showing page to be in same format as the rest of the pages (panel and content)
 * fixed spacing on text boxes
 * added text above listing url on job form telling explicitly to place the application url
+
+3/5/15
+* fixed team page font
 
 **Miscellaneous:**
 
