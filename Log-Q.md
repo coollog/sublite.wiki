@@ -93,6 +93,7 @@
 3/5/15
 * added old faq into new faq
 * added recruiter list with date and company to stats
+* added fb like/share to job listing
 
 **Issues fixed:**
 
