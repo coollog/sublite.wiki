@@ -90,6 +90,9 @@
 * searches now save in database rather than send email report
 * refactored footer and added new team page
 
+3/5/15
+* added old faq into new faq
+
 **Issues fixed:**
 
 1/27/15
