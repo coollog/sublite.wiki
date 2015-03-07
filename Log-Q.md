@@ -95,6 +95,9 @@
 * added recruiter list with date and company to stats
 * added fb like/share to job listing
 
+3/6/15
+* now search queries are by GET and don't need form resubmission
+
 **Issues fixed:**
 
 1/27/15
