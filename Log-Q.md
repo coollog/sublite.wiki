@@ -124,6 +124,10 @@
 3/5/15
 * fixed team page font
 
+3/8/15
+* scaled down search start background
+* fixed layout on messages page
+
 **Miscellaneous:**
 
 1/28/15
