@@ -98,6 +98,9 @@
 3/6/15
 * now search queries are by GET and don't need form resubmission
 
+3/18/15
+* changed landing page stats to separate jobs from sublets
+
 **Issues fixed:**
 
 1/27/15
