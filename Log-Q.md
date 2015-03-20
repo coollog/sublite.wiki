@@ -101,6 +101,9 @@
 3/18/15
 * changed landing page stats to separate jobs from sublets
 
+3/19/15
+* added map for individual listings
+
 **Issues fixed:**
 
 1/27/15
