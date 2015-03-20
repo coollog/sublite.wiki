@@ -104,6 +104,9 @@
 3/19/15
 * added map for individual listings
 
+3/20/15
+* added map for search
+
 **Issues fixed:**
 
 1/27/15
