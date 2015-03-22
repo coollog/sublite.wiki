@@ -110,6 +110,7 @@
 3/22/15
 * added student forgot pass
 * added housing comment feature
+* added a list of sublets that have ending dates before this year to the stats page
 
 **Issues fixed:**
 
