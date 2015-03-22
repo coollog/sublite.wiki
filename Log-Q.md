@@ -109,6 +109,7 @@
 
 3/22/15
 * added student forgot pass
+* added housing comment feature
 
 **Issues fixed:**
 
