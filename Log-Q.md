@@ -112,6 +112,9 @@
 * added housing comment feature
 * added a list of sublets that have ending dates before this year to the stats page
 
+3/26/15
+* added list of unknown schools to stats
+
 **Issues fixed:**
 
 1/27/15
