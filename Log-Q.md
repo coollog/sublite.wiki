@@ -115,6 +115,9 @@
 3/26/15
 * added list of unknown schools to stats
 
+3/30/15
+* add offset to map coords
+
 **Issues fixed:**
 
 1/27/15
@@ -144,6 +147,9 @@
 3/8/15
 * scaled down search start background
 * fixed layout on messages page
+
+3/31/15
+* fixed month price search as the price is now being stored as a string
 
 **Miscellaneous:**
 
