@@ -118,6 +118,9 @@
 3/30/15
 * add offset to map coords
 
+3/31/15
+* message reports now send to the entire group
+
 **Issues fixed:**
 
 1/27/15
@@ -150,6 +153,7 @@
 
 3/31/15
 * fixed month price search as the price is now being stored as a string
+* made prices floats again
 
 **Miscellaneous:**
 
