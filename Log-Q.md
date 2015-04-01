@@ -155,6 +155,9 @@
 * fixed month price search as the price is now being stored as a string
 * made prices floats again
 
+4/1/15
+* fixed referring of many people
+
 **Miscellaneous:**
 
 1/28/15
