@@ -123,6 +123,7 @@
 
 4/9/15
 * made all searching public functionality
+* titled search pages
 
 **Issues fixed:**
 
