@@ -121,6 +121,9 @@
 3/31/15
 * message reports now send to the entire group
 
+4/9/15
+* made all searching public functionality
+
 **Issues fixed:**
 
 1/27/15
