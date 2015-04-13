@@ -125,6 +125,10 @@
 * made all searching public functionality
 * titled search pages
 
+4/12/15
+* added visualization graphs for student registration and messages sent
+* timestamp for registration now
+
 **Issues fixed:**
 
 1/27/15
