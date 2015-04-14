@@ -131,6 +131,7 @@
 
 4/14/15
 * added feedback/report a bug form
+* graph for seeing search queries by city
 
 **Issues fixed:**
 
