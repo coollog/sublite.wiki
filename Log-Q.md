@@ -129,6 +129,9 @@
 * added visualization graphs for student registration and messages sent
 * timestamp for registration now
 
+4/14/15
+* added feedback/report a bug form
+
 **Issues fixed:**
 
 1/27/15
