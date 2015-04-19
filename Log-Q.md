@@ -133,6 +133,9 @@
 * added feedback/report a bug form
 * graph for seeing search queries by city
 
+4/19/15
+* finished message browser
+
 **Issues fixed:**
 
 1/27/15
