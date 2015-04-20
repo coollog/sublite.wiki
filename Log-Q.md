@@ -135,6 +135,8 @@
 
 4/19/15
 * finished message browser
+* added cities with counts to stats
+* added Blog to navbar
 
 **Issues fixed:**
 
