@@ -138,6 +138,10 @@
 * added cities with counts to stats
 * added Blog to navbar
 
+4/21/15
+* added facebook share reminder to sublet form and viewing an owned sublet
+* new whereto page
+
 **Issues fixed:**
 
 1/27/15
