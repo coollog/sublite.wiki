@@ -189,6 +189,9 @@
 2/9/15
 * wrote scraper to scrape emails from orgsync
 
+4/22/15
+* messages now don't send multiple times
+
 **Customer support:**
 
 2/1/15
