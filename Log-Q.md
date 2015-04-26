@@ -142,6 +142,9 @@
 * added facebook share reminder to sublet form and viewing an owned sublet
 * new whereto page
 
+4/26/15
+* only do analytics if not admin
+
 **Issues fixed:**
 
 1/27/15
