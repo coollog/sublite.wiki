@@ -149,6 +149,7 @@
 
 4/27/15
 * logging in redirects to page last on
+* now can show more on recent listings
 
 **Issues fixed:**
 
