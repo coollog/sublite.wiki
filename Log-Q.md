@@ -147,6 +147,9 @@
 * finished hubs sign up page
 * added mongo db connection error handling
 
+4/27/15
+* logging in redirects to page last on
+
 **Issues fixed:**
 
 1/27/15
