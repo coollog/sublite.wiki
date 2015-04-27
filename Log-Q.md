@@ -145,6 +145,7 @@
 4/26/15
 * only do analytics if not admin
 * finished hubs sign up page
+* added mongo db connection error handling
 
 **Issues fixed:**
 
