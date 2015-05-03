@@ -151,6 +151,9 @@
 * logging in redirects to page last on
 * now can show more on recent listings
 
+5/2/15
+* added call-to-action dropdown for social hubs
+
 **Issues fixed:**
 
 1/27/15
