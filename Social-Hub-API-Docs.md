@@ -14,7 +14,6 @@
 * Figure out a format to store date/time
 * Write date/time validations
 * Implement sorting by popularity
-* Don't actually delete posts from database - mark as deleted
 
 # Database Structure #
 
@@ -44,6 +43,7 @@ The "hubs" collection will have a list of hubs. Each hub will be a document that
                 {"date" : NumberLong(1431752158), "id" : "blah"},
                 etc.
             ]
+            "deleted" : false
         },
         etc.
     ],
