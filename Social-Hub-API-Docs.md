@@ -10,7 +10,7 @@ The response will be a JSON string in the following format:
    "data" : {
        /* data goes here if needed, otherwise is empty string */
    },
-   "message" : /* empty string if success, else error message */
+   "message" : /* success message, but usually error message */
 }
 ```
 
@@ -36,8 +36,8 @@ The response will be a JSON string in the following format:
 **Successful Response:**
 ```
 {
-    "status" : "success"
-    "data" : "hub joined"
+    "status" : "success",
+    "data" : "",
     "message" : ""
 }
 ```
@@ -46,5 +46,45 @@ The response will be a JSON string in the following format:
 * "already is member"
 
 ### :small_orange_diamond: case 'load hub info' ###
+**Input:**
+```
+{
+    "id": // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass": // Self explanatory
+    "hub": // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        "name" : "name of hub here"
+        "location" : "location of hub here"
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+### :small_orange_diamond: case 'load events tab' ###
+**Input:**
+```
+{
+    "id": // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass": // Self explanatory
+    "hub": // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -Insert JSON with list of events here-        
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
 ## Posts ##
 ## Events ##
