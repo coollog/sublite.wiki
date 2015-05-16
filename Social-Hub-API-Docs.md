@@ -23,7 +23,7 @@ The response will be a JSON string in the following format:
 # Specific Docs #
 
 ## General Hub Actions ##
-### :black_small_square: case: 'join hub' ###
+### :small_orange_diamond: case: 'join hub' ###
 **Input:**
 ```
 {
@@ -45,6 +45,6 @@ The response will be a JSON string in the following format:
 **Case-specific Error Strings:**
 * "already is member"
 
-### :black_small_square: case 'load hub info' ###
+### :small_orange_diamond: case 'load hub info' ###
 ## Posts ##
 ## Events ##
