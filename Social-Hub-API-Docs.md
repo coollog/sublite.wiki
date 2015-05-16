@@ -23,5 +23,6 @@ The response will be a JSON string in the following format:
 ## Specific Docs ##
 
 ### General Hub Actions ###
+#### Join #####
 ### Posts ###
 ### Events ###
