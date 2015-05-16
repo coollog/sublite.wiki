@@ -20,9 +20,9 @@ The response will be a JSON string in the following format:
 * **"invalid credentials"**: username/password do not match; only applicable in spoofing attempts
 * **"hub doesn't exist"**: self-explanatory
 
-## Specific Docs ##
+# Specific Docs #
 
-### General Hub Actions ###
-#### Join #####
-### Posts ###
-### Events ###
+## General Hub Actions ##
+### Join ###
+## Posts ##
+## Events ##
