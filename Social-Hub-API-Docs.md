@@ -1,7 +1,10 @@
 # Table of Contents #
 [Todo](#todo)
+
 [Database Structure](#database-structure)
+
 [General](#general)
+
 [Specific Docs](#specific-docs)
 
 # TODO #
