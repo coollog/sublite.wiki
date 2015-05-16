@@ -16,5 +16,5 @@ The response will be a JSON string in the following format:
 
 ### General Error Messages ###
 
-`$field is not set // Message missing a required field`
-`invalid credentials // username/password do not match; only applicable in spoofing attempts`
+* $field is not set // Message missing a required field
+* invalid credentials // username/password do not match; only applicable in spoofing attempts
