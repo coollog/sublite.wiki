@@ -1,11 +1,8 @@
 # Table of Contents #
-[Todo](#todo)
-
-[Database Structure](#database-structure)
-
-[General](#general)
-
-[Specific Docs](#specific-docs)
+* [Todo](#todo)
+* [Database Structure](#database-structure)
+* [General](#general)
+* [Specific Docs](#specific-docs)
 
 # TODO #
 * ~~**Check this before sending to Q** :grimacing:~~
