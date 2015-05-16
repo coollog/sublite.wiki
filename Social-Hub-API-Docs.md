@@ -1,6 +1,6 @@
 # Database Structure #
 
-The "hubs" collection will have s list of hubs. Each hub will be a document that looks like this:
+The "hubs" collection will have a list of hubs. Each hub will be a document that looks like this:
 ```
 {
     "_id" : ObjectId("blahblah"),
@@ -211,6 +211,7 @@ The response will be a JSON string in the following format:
 }
 ```
 **Case-specific Error Strings:**
+
 ### :small_orange_diamond: case 'new post' ###
 **Input:**
 ```
@@ -234,6 +235,7 @@ The response will be a JSON string in the following format:
 ```
 **Case-specific Error Strings:**
 * "post too long (exceeds 2000 characters)"
+
 ### :small_orange_diamond: case 'click like' ###
 Likes the post if it wasn't liked already, otherwise unlikes the post.
 **Input:**
@@ -255,6 +257,7 @@ Likes the post if it wasn't liked already, otherwise unlikes the post.
 ```
 **Case-specific Error Strings:**
 * "post does not exist"
+
 ### :small_orange_diamond: case 'click like' ###
 Likes the post if it wasn't liked already, otherwise unlikes the post.
 **Input:**
