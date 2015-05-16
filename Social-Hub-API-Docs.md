@@ -9,11 +9,12 @@
 
 # TODO #
 * **Check this before sending to Q** :grimacing: 
-* **Test new successString function**
+* ~~**Test new successString function**~~
 * Write unit tests??? :anguished: 
 * Figure out a format to store date/time
 * Write date/time validations
 * Implement sorting by popularity
+* ~~Don't actually delete posts from database - mark as deleted~~
 
 # Database Structure #
 
@@ -276,7 +277,7 @@ Likes the post if it wasn't liked already, otherwise unlikes the post.
 **Case-specific Error Strings:**
 * "post does not exist"
 
-### :small_orange_diamond: case 'click like' ###
+### :small_orange_diamond: case 'delete post' ###
 Likes the post if it wasn't liked already, otherwise unlikes the post.
 **Input:**
 ```
@@ -410,6 +411,7 @@ Likes the post if it wasn't liked already, otherwise unlikes the post.
 
 ### :small_orange_diamond: case 'leave event' ###
 Opposite of 'rsvp event'.
+
 **Input:**
 ```
 {
