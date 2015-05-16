@@ -148,5 +148,47 @@ The response will be a JSON string in the following format:
 }
 ```
 **Case-specific Error Strings:**
+
+### :small_orange_diamond: case 'load members tab' ###
+**Input:**
+```
+{
+    "id": // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass": // Self explanatory
+    "hub": // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -Insert JSON with list of members here-        
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+
+### :small_orange_diamond: case 'load posts tab' ###
+**Input:**
+```
+{
+    "id": // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass": // Self explanatory
+    "hub": // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -Insert JSON with list of posts sorted in chronological order here-        
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
 ## Posts ##
 ## Events ##
