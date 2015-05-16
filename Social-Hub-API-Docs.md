@@ -1,5 +1,7 @@
 ## Responses ##
 
+### Format ###
+
 The response will be a JSON string in the following format:
 
 ```
@@ -11,3 +13,8 @@ The response will be a JSON string in the following format:
    "message" : /* empty string if success, else error message */
 }
 ```
+
+### General Error Messages ###
+
+`$field is not set // Message missing a required field`
+`invalid credentials // username/password do not match; only applicable in spoofing attempts`
