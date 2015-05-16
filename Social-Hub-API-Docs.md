@@ -34,7 +34,7 @@
 * ~~**Check this before sending to Q** :grimacing:~~
 * ~~**Test new successString function**~~
 * Write unit tests??? :anguished: 
-* Figure out a format to store date/time
+* Agree on a format to store date/time
 * Write date/time validations
 * Implement sorting by popularity
 * ~~Don't actually delete posts from database - mark as deleted~~
