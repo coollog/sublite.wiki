@@ -23,6 +23,28 @@ The response will be a JSON string in the following format:
 # Specific Docs #
 
 ## General Hub Actions ##
-### Join ###
+### case: 'join hub' ###
+**Input:**
+```
+{
+    "id": // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass": // Self explanatory
+    "hub": // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+}
+```
+
+**Successful Response:**
+```
+{
+    "status" : "success"
+    "data" : "hub joined"
+    "message" : ""
+}
+```
+
+**Case-specific Error Strings:**
+* **"already is member"**
+
+### case 'load hub info' ###
 ## Posts ##
 ## Events ##
