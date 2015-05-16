@@ -1,3 +1,65 @@
+# Database Structure #
+
+The "hubs" collection will have s list of hubs. Each hub will be a document that looks like this:
+```
+{
+    "_id" : ObjectId("blahblah"),
+    "name" : "New York City",
+    "location" : {
+        -insert geocode stuff here-
+    },
+    "members" : [
+        {"date" : "blah", "id" : "blah"},
+        etc.
+    ]
+    "posts" : [
+        {
+            "id" : "blah",
+            "parent" : "empty string or id of parent"
+            "children" : [
+                "firstid", "secondid", etc
+            ]
+            "from" : "Tony",
+            "date" : NumberLong(1431752158),
+            "content" : "yo what's up",
+            "likes" : [
+                {"date" : NumberLong(1431752158), "id" : "blah"},
+                etc.
+            ]
+        },
+        etc.
+    ],
+    "events" : [
+        {
+            "id" : ObjectId("blah"),
+            "title" : "blah",
+            "creator" : "blah",
+            "startdate" : "blah",
+            "starttime" : "blah",
+            "enddate" : "blah",
+            "endtime" : "blah",
+            "location" : "blah",
+            "address" : "blah",
+            "geocode" : "blah",
+            "going" : [
+                {"date" :  NumberLong(1431752158), "id" : "tonysid"},
+                etc.
+            ],
+            "comments" : [
+                {
+                    "id" : ObjectId("blah"),
+                    "from" : "insertidhere",
+                    "date" : NumberLong(19283712312),
+                    "content" : "hello there"
+                },
+                etc.
+            ]
+        },
+        etc.
+    ]
+}
+```
+# General #
 ## Responses ##
 
 ### Format ###
