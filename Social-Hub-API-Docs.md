@@ -191,4 +191,92 @@ The response will be a JSON string in the following format:
 ```
 **Case-specific Error Strings:**
 ## Posts ##
+### :small_orange_diamond: case 'sort most recent' ###
+**Input:**
+```
+{
+    "id": // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass": // Self explanatory
+    "hub": // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -Insert JSON with list of posts sorted in chronological order here-        
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+### :small_orange_diamond: case 'new post' ###
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "content" : // String containing the text of the post
+    "parentid" : // empty string if new post, otherwise string containing the ID of its parent comment
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -JSON of the post that was just added to the database-        
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+* "post too long (exceeds 2000 characters)"
+### :small_orange_diamond: case 'click like' ###
+Likes the post if it wasn't liked already, otherwise unlikes the post.
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "postid" : // String containing the ID of the post to like/unlike
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : "",
+    "message" : "post $postid [liked/unliked]"
+}
+```
+**Case-specific Error Strings:**
+* "post does not exist"
+### :small_orange_diamond: case 'click like' ###
+Likes the post if it wasn't liked already, otherwise unlikes the post.
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "postid" : // String containing the ID of the post to delete
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -JSON of the post that was deleted-
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+* "post does not exist"
+* "cannot delete someone else's post"
 ## Events ##
