@@ -1,6 +1,7 @@
 # TODO #
+* **Check this before sending to Q** :grimacing: 
 * **Test new successString function**
-* Write unit tests???
+* Write unit tests??? :anguished: 
 * Figure out a format to store date/time
 * Write date/time validations
 * Implement sorting by popularity
