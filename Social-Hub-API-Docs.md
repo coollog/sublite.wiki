@@ -1,8 +1,10 @@
 # Table of Contents #
 * [Todo](#todo)
 * [Database Structure](#database-structure)
-    * [Responses](#responses)
 * [General](#general)
+    * [Responses](#responses)
+        * [Format](#format)
+        * [General Error Message](#general-error-messages)
 * [Specific Docs](#specific-docs)
 
 # TODO #
