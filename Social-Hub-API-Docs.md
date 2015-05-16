@@ -1,3 +1,11 @@
+# TODO #
+* **Test new successString function**
+* Write unit tests???
+* Figure out a format to store date/time
+* Write date/time validations
+* Implement sorting by popularity
+* Don't actually delete posts from database - mark as deleted
+
 # Database Structure #
 
 The "hubs" collection will have a list of hubs. Each hub will be a document that looks like this:
@@ -282,4 +290,285 @@ Likes the post if it wasn't liked already, otherwise unlikes the post.
 **Case-specific Error Strings:**
 * "post does not exist"
 * "cannot delete someone else's post"
+
 ## Events ##
+
+### :small_orange_diamond: case 'load event info' ###
+
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "event" : // String containing the ID of the event
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -JSON of the event, minus its RSVP list and comments-
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+* "event does not exist"
+
+### :small_orange_diamond: case 'create event' ###
+
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "eventtitle" : // String containing the title
+    "starttime" : // String containing start date and time
+    "endtime" : // String containing end date and time
+    "locationname" : // Example: "Commons"
+    "address" : // String containing address
+    "description" :
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -JSON of the event-
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+* "event title too long"
+* "event description too long"
+* "invalid start date: please check date"
+* "invalid end date: please check date"
+* "invalid date range: end date should be after start date."
+
+### :small_orange_diamond: case 'delete event' ###
+
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "event" : // String containing the ID of the event
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -JSON of the event deleted-
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+* "event does not exist"
+* "cannot delete someone else's event"
+
+### :small_orange_diamond: case 'rsvp event' ###
+
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "event" : // String containing the ID of the event
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : "",
+    "message" : "joined event $event"
+}
+```
+**Case-specific Error Strings:**
+* "event does not exist"
+* "already RSVP'd"
+
+### :small_orange_diamond: case 'leave event' ###
+Opposite of 'rsvp event'.
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "event" : // String containing the ID of the event
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : "",
+    "message" : "left event $event"
+}
+```
+**Case-specific Error Strings:**
+* "event does not exist"
+* "already left event"
+
+### :small_orange_diamond: case 'respond to event' ###
+'Yes' or 'No'.
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "event" : // String containing the ID of the event
+}
+```
+**Successful Responses:**
+```
+{
+    "status" : "success",
+    "data" : "",
+    "message" : "joined event $event"
+}
+```
+```
+{
+    "status" : "success",
+    "data" : "",
+    "message" : "did not join event $event"
+}
+```
+**Case-specific Error Strings:**
+* "event does not exist"
+* "already RSVP'd"
+
+### :small_orange_diamond: case 'list going' ###
+Lists attendees.
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "event" : // String containing the ID of the event
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -JSON list of attendees, same format as in database spec-
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+* "event does not exist"
+
+### :small_orange_diamond: case 'load event description' ###
+
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "event" : // String containing the ID of the event
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : // STRING containing the description
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+* "event does not exist"
+
+### :small_orange_diamond: case 'new event comment' ###
+
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "event" : // String containing the ID of the event
+    "content" : // String containing the content of the comment
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -JSON of the new comment-
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+* "event does not exist"
+
+### :small_orange_diamond: case 'delete event comment' ###
+
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "event" : // String containing the ID of the event
+    "comment" : // String containing the ID of the comment
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -JSON of the deleted comment-
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+* "event does not exist"
+* "comment does not exist"
+* "cannot delete someone else's comment"
+
+### :small_orange_diamond: case 'load event comments' ###
+
+**Input:**
+```
+{
+    "id" : // String containing the ID of the user e.g. "55566d01172f559e8ece6c88"
+    "pass" : // Self explanatory
+    "hub" : // String containing the ID of the hub e.g. "55566d01172f559e8ece6c88"
+    "event" : // String containing the ID of the event
+}
+```
+**Successful Response:**
+```
+{
+    "status" : "success",
+    "data" : {
+        -JSON list of comments in chronological order-
+    },
+    "message" : ""
+}
+```
+**Case-specific Error Strings:**
+* "event does not exist"
