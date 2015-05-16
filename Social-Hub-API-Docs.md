@@ -18,3 +18,10 @@ The response will be a JSON string in the following format:
 
 * **"$field is not set"**: Message missing a required field
 * **"invalid credentials"**: username/password do not match; only applicable in spoofing attempts
+* **"hub doesn't exist"**: self-explanatory
+
+## Specific Docs ##
+
+### General Hub Actions ###
+### Posts ###
+### Events ###
