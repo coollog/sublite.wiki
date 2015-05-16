@@ -103,7 +103,7 @@ The response will be a JSON string in the following format:
 
 # Specific Docs #
 
-## General Hub Actions ##
+## :red_circle: General Hub Actions ##
 ### :small_orange_diamond: case: 'join hub' ###
 **Input:**
 ```
@@ -209,7 +209,7 @@ The response will be a JSON string in the following format:
 }
 ```
 **Case-specific Error Strings:**
-## Posts ##
+## :red_circle: Posts ##
 ### :small_orange_diamond: case 'sort most recent' ###
 **Input:**
 ```
@@ -302,7 +302,7 @@ Likes the post if it wasn't liked already, otherwise unlikes the post.
 * "post does not exist"
 * "cannot delete someone else's post"
 
-## Events ##
+## :red_circle: Events ##
 
 ### :small_orange_diamond: case 'load event info' ###
 
