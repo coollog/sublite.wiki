@@ -8,7 +8,7 @@
 [Specific Docs](#specific-docs)
 
 # TODO #
-* **Check this before sending to Q** :grimacing: 
+* ~~**Check this before sending to Q** :grimacing:~~
 * ~~**Test new successString function**~~
 * Write unit tests??? :anguished: 
 * Figure out a format to store date/time
