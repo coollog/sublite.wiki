@@ -154,6 +154,9 @@
 5/2/15
 * added call-to-action dropdown for social hubs
 
+5/18/15
+* added environment flag for using different dbs for production and development (and later testing)
+
 **Issues fixed:**
 
 1/27/15
