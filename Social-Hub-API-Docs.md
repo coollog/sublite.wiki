@@ -165,6 +165,7 @@ The response will be a JSON string in the following format:
     "data" : {
         "name" : "name of hub here"
         "location" : "location of hub here"
+        "ismember" : "joined the hub?"
     },
     "message" : ""
 }
