@@ -157,6 +157,12 @@
 5/18/15
 * added environment flag for using different dbs for production and development (and later testing)
 
+7/13/15
+* publicized social hubs by adding a list of them
+
+7/18/15
+* geoindexed hubs and give closest hub when signing up
+
 **Issues fixed:**
 
 1/27/15
